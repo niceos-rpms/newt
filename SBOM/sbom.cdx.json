@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pagure.io/newt"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-only"
+          }
+        }
+      ],
+      "name": "newt",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "newt"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.52.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "81043641201d8a3d37bc999c07326d8192dc70d49f99a72b2c1004d4772af0bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "68f7330f4b5e660fdff1a22b575eab586c3b42b9dcb4abe37124b67ffbb6a369"
+        }
+      ],
+      "purl": "pkg:rpm/newt@0.52.24-1",
+      "type": "library",
+      "version": "0.52.24-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ded7e221f85f642521c49b1826c8de19845aa372baf5d630a51774b544fbdbb"
+        }
+      ],
+      "name": "newt-0.52.24.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://releases.pagure.org/newt/newt-0.52.24.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "newt-0.52.24.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pagure.io/newt"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-only"
+          }
+        }
+      ],
+      "name": "newt",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "newt"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.52.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "81043641201d8a3d37bc999c07326d8192dc70d49f99a72b2c1004d4772af0bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "68f7330f4b5e660fdff1a22b575eab586c3b42b9dcb4abe37124b67ffbb6a369"
+        }
+      ],
+      "purl": "pkg:rpm/newt@0.52.24-1",
+      "type": "library",
+      "version": "0.52.24-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

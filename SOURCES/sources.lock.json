@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "newt-0.52.24.tar.gz",
+      "gost12": "ba5ba2910e654298a3a565df35b5c5ec23cff51abf1ecf1637a6f48b745be182",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "newt-0.52.24.tar.gz",
+      "remote_url": "https://releases.pagure.org/newt/newt-0.52.24.tar.gz",
+      "sha256": "5ded7e221f85f642521c49b1826c8de19845aa372baf5d630a51774b544fbdbb",
+      "size": 176693,
+      "token": "https://releases.pagure.org/newt/newt-0.52.24.tar.gz",
+      "wanted": "newt-0.52.24.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "newt",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.52.24-1",
+    "name": "newt",
+    "release": "1",
+    "version": "0.52.24"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "newt.spec",
+    "gost12": "c2511dd9cec8980af285ef7ff658425e23154f171c742985f881e7d8bb275926",
+    "preprocessed_sha256": "81bc756cf58d853c5d6683a80ac76776e42cfc540cf1ef7cb384e7a758205a22",
+    "sha256": "81043641201d8a3d37bc999c07326d8192dc70d49f99a72b2c1004d4772af0bc"
+  }
+}
